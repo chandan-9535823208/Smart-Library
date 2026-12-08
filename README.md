@@ -19,3 +19,7 @@ The demo data is stored in this browser only. Use **Reset demo** to restore the 
 - Responsive layout for desktop and mobile
 
 This is currently a frontend demo, not an AWS-connected application. No AWS resources have been created. A DynamoDB-backed API and deployment are still needed before treating this as a cloud-hosted challenge submission. The challenge deadline in the supplied brief was 27 November 2026, so confirm with Techfest whether late submissions are accepted.
+
+## Deploy to GitHub Pages
+
+The GitHub Actions workflow in `.github/workflows/deploy.yml` builds the Vite app and publishes the `dist` folder. In the repository settings, open **Pages** and set the publishing source to **GitHub Actions**. Push a commit to `main` or run the workflow manually from the **Actions** tab. The Vite base path is configured for the `Smart-Library` repository.
